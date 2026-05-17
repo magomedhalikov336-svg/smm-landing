@@ -6,8 +6,8 @@ export const CONTACTS = {
   telegramUsername: "your_telegram",   // ← Ваш Telegram username (без @)
   whatsappPhone: "79991234567",        // ← Ваш номер WhatsApp (без + и пробелов)
   instagramUsername: "your_instagram", // ← Ваш Instagram username (без @)
-  name: "Ваше Имя",                   // ← Как вас зовут (Имя Фамилия или псевдоним)
-  tagline: "SMM-специалист",           // ← Подпись под именем
+  name: "Руслан Халиков",
+  tagline: "SMM-специалист",
 };
 
 export const HERO = {

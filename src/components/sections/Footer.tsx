@@ -6,20 +6,21 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-slate-900 text-slate-400 py-12">
+    <footer className="bg-dark-900 text-white/40 py-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-white font-bold text-lg">{CONTACTS.name}</p>
-            <p className="text-sm mt-1">{CONTACTS.tagline}</p>
+            <p className="font-display font-bold text-lg text-white">{CONTACTS.name}</p>
+            <p className="text-sm mt-0.5">{CONTACTS.tagline}</p>
           </div>
 
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3">
             <a
               href={telegramLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center hover:bg-brand-600 transition-colors duration-200"
+              className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-200 hover:scale-110"
+              style={{ background: "rgba(255,255,255,0.07)" }}
               aria-label="Telegram"
             >
               <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor">
@@ -30,7 +31,8 @@ export function Footer() {
               href={instagramLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center hover:bg-brand-600 transition-colors duration-200"
+              className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-200 hover:scale-110"
+              style={{ background: "rgba(255,255,255,0.07)" }}
               aria-label="Instagram"
             >
               <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor">

@@ -1,12 +1,20 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Playfair_Display, Mulish } from "next/font/google";
 import "./globals.css";
 import { CONTACTS } from "@/lib/data";
 
-const inter = Inter({
+const playfair = Playfair_Display({
   subsets: ["latin", "cyrillic"],
-  variable: "--font-inter",
+  variable: "--font-playfair",
   display: "swap",
+  weight: ["400", "600", "700", "800"],
+});
+
+const mulish = Mulish({
+  subsets: ["latin", "cyrillic"],
+  variable: "--font-mulish",
+  display: "swap",
+  weight: ["300", "400", "500", "600", "700", "800"],
 });
 
 export const metadata: Metadata = {
@@ -36,7 +44,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ru" className={inter.variable}>
+    <html lang="ru" className={`${playfair.variable} ${mulish.variable}`}>
       <body>{children}</body>
     </html>
   );
